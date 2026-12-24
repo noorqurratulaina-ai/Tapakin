@@ -1,0 +1,22 @@
+CARA MENJALANKAN TAPAKIN (tidak perlu MySQL atau Composer)
+1. Butuh PHP 8.2 atau lebih baru (XAMPP versi 8.2+ bisa), ekstensi pdo_sqlite aktif.
+2. Ekstrak zip.
+3. Windows: klik dua kali jalankan.bat. Kalau PHP dari XAMPP belum ada di PATH,
+   buka terminal di folder ini lalu: C:\xampp\php\php.exe artisan serve
+   Mac/Linux: php artisan serve
+4. Buka http://127.0.0.1:8000  (perlu internet untuk tampilan dan peta)
+
+AKUN TES
+Admin    : admin@tapakin.id / admin123
+Pengguna : rizky@tapakin.id / 123456
+
+YANG PERLU DITES
+[ ] Daftar akun baru, login, logout
+[ ] Booking dengan bukti bayar, lalu cek riwayat
+[ ] Admin: lihat bukti, verifikasi, poin pengguna bertambah 25
+[ ] Admin: cetak/tampilkan kode QR wisata
+[ ] Pengguna: scan QR itu dengan kamera (tampilkan QR di layar HP lain)
+[ ] Ganti foto profil
+[ ] Peta, Rute Ramah, Paspor, tukar reward
+[ ] Perkecil jendela browser (tampilan HP)
+Kalau ada error, kirim screenshot dan nama halamannya.
